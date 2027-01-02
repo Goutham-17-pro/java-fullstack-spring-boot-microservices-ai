@@ -12,14 +12,28 @@
 
 // vartical bar
 
-class While2 {
+// class While2 {
+//     public static void main(String[] args) {
+
+//         int i = 1;
+
+//         while (i <= 10) {
+//             System.out.print(i + " ");
+//             i++;
+//         }
+//     }
+// }
+
+// one more example
+
+class While3 {
     public static void main(String[] args) {
 
-        int i = 1;
+        int i = 2;
 
-        while (i <= 10) {
+        while (i <= 20) {
             System.out.print(i + " ");
-            i++;
+            i = i + 2;
         }
     }
 }
